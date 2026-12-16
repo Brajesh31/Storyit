@@ -9,7 +9,7 @@
     "@prisma/client": "^6.11.1",
     "@prisma/extension-accelerate": "^2.0.1",
     "bcryptjs": "^3.0.2",
-    "hono": "^4.8.3",
+    "hono": "^4.13.16",
     "prisma": "^6.11.1"
   },
   "devDependencies": {
